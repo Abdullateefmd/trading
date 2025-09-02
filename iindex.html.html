@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" crossorigin="anonymous" async="" src="./trading_files/array.js.download"></script><script src="./trading_files/e.js.download"></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradingPro - Accurate Trading Tips for Beginners</title>
+    <script src="./trading_files/3.4.16"></script>
+    <link href="./trading_files/css2" rel="stylesheet">
+    <link href="./trading_files/remixicon.min.css" rel="stylesheet">
+    <script src="./trading_files/echarts.min.js.download"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0062FF',
+                        secondary: '#00B2FF'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        .market-ticker {
+            animation: ticker 30s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.16 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.left-0{left:0px}.left-3{left:0.75rem}.right-0{right:0px}.top-0{top:0px}.top-1\/2{top:50%}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.h-16{height:4rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-\[120px\]{height:120px}.h-\[300px\]{height:300px}.h-\[600px\]{height:600px}.w-16{width:4rem}.w-5{width:1.25rem}.w-64{width:16rem}.w-8{width:2rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.whitespace-nowrap{white-space:nowrap}.\!rounded-button{border-radius:8px !important}.rounded-button{border-radius:8px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:16px}.border{border-width:1px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-none{border-style:none}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-50\/50{background-color:rgb(249 250 251 / 0.5)}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(0 98 255 / var(--tw-bg-opacity, 1))}.bg-primary\/5{background-color:rgb(0 98 255 / 0.05)}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-white\/95{--tw-gradient-from:rgb(255 255 255 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-white\/30{--tw-gradient-to:rgb(255 255 255 / 0.3) var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pl-10{padding-left:2.5rem}.pr-4{padding-right:1rem}.pt-16{padding-top:4rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.text-right{text-align:right}.font-\[\'Pacifico\'\]{font-family:'Pacifico'}.text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(0 98 255 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-shadow{transition-property:box-shadow;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-primary:hover{--tw-border-opacity:1;border-color:rgb(0 98 255 / var(--tw-border-opacity, 1))}.hover\:bg-primary\/90:hover{background-color:rgb(0 98 255 / 0.9)}.hover\:text-gray-900:hover{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(0 98 255 / var(--tw-text-opacity, 1))}.hover\:text-primary\/80:hover{color:rgb(0 98 255 / 0.8)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-primary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(0 98 255 / var(--tw-ring-opacity, 1))}.focus\:ring-primary\/20:focus{--tw-ring-color:rgb(0 98 255 / 0.2)}</style><link type="image/png" rel="icon" href="https://public.readdy.ai/gen_page/readdy-logo.png"><link rel="stylesheet" href="./trading_files/css2(1)"></head>
+<body class="bg-white">
+    <header class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
+        <nav class="flex items-center justify-between px-8 h-16">
+            <div class="flex items-center gap-12">
+                <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-2xl font-[&#39;Pacifico&#39;] text-primary">logo</a>
+                <div class="flex items-center gap-8">
+                    <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-gray-900 hover:text-primary">Home</a>
+                    <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-gray-900 hover:text-primary">Trading Tips</a>
+                    <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-gray-900 hover:text-primary">Learn Trading</a>
+                    <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-gray-900 hover:text-primary">Market Analysis</a>
+                    <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-gray-900 hover:text-primary">Account</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="relative">
+                    <input type="text" placeholder="Search tips..." class="pl-10 pr-4 py-2 w-64 bg-gray-50 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-primary/20">
+                    <div class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 flex items-center justify-center text-gray-400">
+                        <i class="ri-search-line"></i>
+                    </div>
+                </div>
+                <button class="px-4 py-2 text-sm text-gray-600 hover:text-primary !rounded-button">Sign In</button>
+                <button class="px-4 py-2 text-sm text-white bg-primary hover:bg-primary/90 !rounded-button">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-16">
+        <section class="relative h-[600px] flex items-center" style="background-image: url(&#39;https://readdy.ai/api/search-image?query=modern%20minimalist%20trading%20office%20environment%20with%20subtle%20blue%20tones%2C%20clean%20workspace%20with%20multiple%20monitors%20showing%20financial%20charts%2C%20natural%20light%20coming%20through%20large%20windows%2C%20creating%20a%20professional%20and%20calming%20atmosphere%2C%20perfect%20for%20financial%20analysis&amp;width=1920&amp;height=600&amp;seq=1&amp;orientation=landscape&#39;); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-gradient-to-r from-white/95 to-white/30"></div>
+            <div class="relative container mx-auto px-8">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl font-bold text-gray-900 mb-6">Master Trading with Expert Tips &amp; Analysis</h1>
+                    <p class="text-xl text-gray-600 mb-8">Join over 100,000 traders who trust our data-driven insights and achieve up to 85% success rate in their trades.</p>
+                    <div class="flex gap-4">
+                        <button class="px-6 py-3 bg-primary text-white hover:bg-primary/90 !rounded-button">Get Started Free</button>
+                        <button class="px-6 py-3 border border-gray-200 text-gray-700 hover:border-primary hover:text-primary !rounded-button">Watch Demo</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="bg-gray-50/50 py-4 overflow-hidden border-y border-gray-100">
+            <div class="market-ticker flex items-center gap-8 text-sm whitespace-nowrap">
+                <span class="flex items-center gap-2"><i class="ri-arrow-up-line text-green-500"></i>BTC/USD <span class="font-medium">$48,235.65</span> <span class="text-green-500">+2.45%</span></span>
+                <span class="flex items-center gap-2"><i class="ri-arrow-down-line text-red-500"></i>ETH/USD <span class="font-medium">$2,856.12</span> <span class="text-red-500">-0.82%</span></span>
+                <span class="flex items-center gap-2"><i class="ri-arrow-up-line text-green-500"></i>EUR/USD <span class="font-medium">1.0924</span> <span class="text-green-500">+0.15%</span></span>
+                <span class="flex items-center gap-2"><i class="ri-arrow-up-line text-green-500"></i>AAPL <span class="font-medium">$175.84</span> <span class="text-green-500">+1.23%</span></span>
+                <span class="flex items-center gap-2"><i class="ri-arrow-down-line text-red-500"></i>TSLA <span class="font-medium">$248.50</span> <span class="text-red-500">-2.10%</span></span>
+            </div>
+        </div>
+
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-8">
+                <div class="flex justify-between items-center mb-8">
+                    <h2 class="text-2xl font-bold text-gray-900">Latest Trading Tips</h2>
+                    <div class="flex items-center gap-2 bg-gray-50 p-1 rounded-full">
+                        <button class="px-4 py-1 text-sm bg-white shadow-sm rounded-full">All</button>
+                        <button class="px-4 py-1 text-sm text-gray-600 hover:text-gray-900">Stocks</button>
+                        <button class="px-4 py-1 text-sm text-gray-600 hover:text-gray-900">Forex</button>
+                        <button class="px-4 py-1 text-sm text-gray-600 hover:text-gray-900">Crypto</button>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-lg border border-gray-100 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 text-xs font-medium bg-blue-50 text-blue-600 rounded-full">Stocks</span>
+                            <div class="flex items-center gap-1 text-green-500 text-sm">
+                                <i class="ri-bar-chart-fill"></i>
+                                <span>92% Success</span>
+                            </div>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">NVIDIA (NVDA) Shows Bullish Pattern</h3>
+                        <p class="text-gray-600 text-sm mb-4">Technical analysis indicates a potential breakout above $500 resistance level. Consider long positions with strict stop-loss.</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-gray-500">2 hours ago</span>
+                            <div class="flex items-center gap-1 text-amber-500">
+                                <i class="ri-alert-line"></i>
+                                <span>Medium Risk</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg border border-gray-100 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 text-xs font-medium bg-purple-50 text-purple-600 rounded-full">Forex</span>
+                            <div class="flex items-center gap-1 text-green-500 text-sm">
+                                <i class="ri-bar-chart-fill"></i>
+                                <span>88% Success</span>
+                            </div>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">EUR/USD Technical Setup</h3>
+                        <p class="text-gray-600 text-sm mb-4">Double bottom formation on 4H chart suggests potential reversal. Key support at 1.0850 with resistance at 1.0950.</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-gray-500">4 hours ago</span>
+                            <div class="flex items-center gap-1 text-green-500">
+                                <i class="ri-shield-check-line"></i>
+                                <span>Low Risk</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg border border-gray-100 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 text-xs font-medium bg-orange-50 text-orange-600 rounded-full">Crypto</span>
+                            <div class="flex items-center gap-1 text-green-500 text-sm">
+                                <i class="ri-bar-chart-fill"></i>
+                                <span>85% Success</span>
+                            </div>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Bitcoin Weekly Analysis</h3>
+                        <p class="text-gray-600 text-sm mb-4">BTC showing strength above 200-day MA. Watch for potential breakout above $50K with increasing volume.</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-gray-500">6 hours ago</span>
+                            <div class="flex items-center gap-1 text-red-500">
+                                <i class="ri-error-warning-line"></i>
+                                <span>High Risk</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-gray-50/50">
+            <div class="container mx-auto px-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-8">Market Overview</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="col-span-2 bg-white p-6 rounded-lg border border-gray-100">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="font-semibold text-gray-900">S&amp;P 500 Performance</h3>
+                            <div class="flex items-center gap-4 text-sm">
+                                <span class="text-gray-500">Last 30 Days</span>
+                                <button class="text-primary hover:text-primary/80">
+                                    <i class="ri-download-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="marketChart" class="w-full h-[300px]" _echarts_instance_="ec_1756806908086" style="user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); position: relative;"><div style="position: relative; width: 914px; height: 300px; padding: 0px; margin: 0px; border-width: 0px;"><canvas data-zr-dom-id="zr_0" width="1142" height="375" style="position: absolute; left: 0px; top: 0px; width: 914px; height: 300px; user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); padding: 0px; margin: 0px; border-width: 0px;"></canvas></div><div class=""></div></div>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg border border-gray-100">
+                            <h3 class="font-semibold text-gray-900 mb-4">Market Sentiment</h3>
+                            <div id="sentimentChart" class="w-full h-[120px]" _echarts_instance_="ec_1756806908087" style="user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); position: relative;"><div style="position: relative; width: 420px; height: 120px; padding: 0px; margin: 0px; border-width: 0px;"><canvas data-zr-dom-id="zr_0" width="525" height="150" style="position: absolute; left: 0px; top: 0px; width: 420px; height: 120px; user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); padding: 0px; margin: 0px; border-width: 0px;"></canvas></div><div class=""></div></div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-100">
+                            <h3 class="font-semibold text-gray-900 mb-4">Top Movers</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-blue-50 rounded-full flex items-center justify-center">
+                                            <i class="ri-apple-fill text-blue-600"></i>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-gray-900">AAPL</div>
+                                            <div class="text-xs text-gray-500">Apple Inc.</div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="font-medium text-gray-900">$175.84</div>
+                                        <div class="text-xs text-green-500">+1.23%</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-purple-50 rounded-full flex items-center justify-center">
+                                            <i class="ri-microsoft-fill text-purple-600"></i>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-gray-900">MSFT</div>
+                                            <div class="text-xs text-gray-500">Microsoft Corp.</div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="font-medium text-gray-900">$378.92</div>
+                                        <div class="text-xs text-green-500">+0.85%</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-red-50 rounded-full flex items-center justify-center">
+                                            <i class="ri-netflix-fill text-red-600"></i>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-gray-900">NFLX</div>
+                                            <div class="text-xs text-gray-500">Netflix Inc.</div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="font-medium text-gray-900">$485.67</div>
+                                        <div class="text-xs text-red-500">-0.42%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-8">
+                <div class="max-w-xl mx-auto text-center mb-12">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4">Start Your Trading Journey Today</h2>
+                    <p class="text-gray-600">Join thousands of successful traders who use our platform to make informed decisions and achieve their financial goals.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-blue-50 rounded-full flex items-center justify-center">
+                            <i class="ri-line-chart-line text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">85% Success Rate</h3>
+                        <p class="text-sm text-gray-600">Our trading tips have consistently achieved high success rates across different market conditions.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-green-50 rounded-full flex items-center justify-center">
+                            <i class="ri-user-star-line text-2xl text-green-600"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">100K+ Active Users</h3>
+                        <p class="text-sm text-gray-600">Join our growing community of traders who trust our platform for daily market insights.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-purple-50 rounded-full flex items-center justify-center">
+                            <i class="ri-24-hours-line text-2xl text-purple-600"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">24/7 Market Coverage</h3>
+                        <p class="text-sm text-gray-600">Get real-time updates and analysis for all major markets around the clock.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-primary/5">
+            <div class="container mx-auto px-8">
+                <div class="max-w-xl mx-auto text-center">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-8">Ready to Start Trading?</h2>
+                    <div class="flex justify-center gap-4">
+                        <button class="px-6 py-3 bg-primary text-white hover:bg-primary/90 !rounded-button">Create Free Account</button>
+                        <button class="px-6 py-3 border border-gray-200 text-gray-700 hover:border-primary hover:text-primary !rounded-button">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="container mx-auto px-8">
+            <div class="grid grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="text-2xl font-[&#39;Pacifico&#39;] text-white mb-4 block">logo</a>
+                    <p class="text-sm mb-6">Empowering traders with accurate market insights and professional analysis tools.</p>
+                    <div class="flex gap-4">
+                        <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white"><i class="ri-twitter-x-line"></i></a>
+                        <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white"><i class="ri-linkedin-line"></i></a>
+                        <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white"><i class="ri-facebook-line"></i></a>
+                        <a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white"><i class="ri-instagram-line"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Trading Tips</a></li>
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Market Analysis</a></li>
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Learning Resources</a></li>
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Premium Features</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Support</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Help Center</a></li>
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Contact Us</a></li>
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="https://readdy.link/share/5c3ca7bbae627a337ee40444d35c4263#" class="hover:text-white">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-white mb-4">Newsletter</h3>
+                    <p class="text-sm mb-4">Subscribe to get daily trading tips and market updates.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 bg-gray-800 rounded-button text-sm border-none focus:ring-2 focus:ring-primary">
+                        <button class="px-4 py-2 bg-primary text-white hover:bg-primary/90 !rounded-button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800 text-sm">
+                <div class="flex justify-between items-center">
+                    <div>© 2025 TradingPro. All rights reserved.</div>
+                    <div class="flex items-center gap-4">
+                        <i class="ri-visa-line text-2xl"></i>
+                        <i class="ri-mastercard-line text-2xl"></i>
+                        <i class="ri-paypal-line text-2xl"></i>
+                        <i class="ri-apple-fill text-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" crossorigin="anonymous" src="./trading_files/surveys.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./trading_files/dead-clicks-autocapture.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./trading_files/config.js.download"></script><script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const marketChart = echarts.init(document.getElementById('marketChart'));
+            const marketOption = {
+                animation: false,
+                grid: { top: 10, right: 0, bottom: 20, left: 40 },
+                xAxis: {
+                    type: 'category',
+                    data: Array.from({length: 30}, (_, i) => i + 1),
+                    axisLine: { show: false },
+                    axisTick: { show: false }
+                },
+                yAxis: {
+                    type: 'value',
+                    axisLine: { show: false },
+                    axisTick: { show: false },
+                    splitLine: { lineStyle: { color: '#f1f5f9' } }
+                },
+                series: [{
+                    data: Array.from({length: 30}, () => Math.random() * 100 + 400),
+                    type: 'line',
+                    smooth: true,
+                    symbol: 'none',
+                    lineStyle: { color: 'rgba(87, 181, 231, 1)' },
+                    areaStyle: {
+                        color: {
+                            type: 'linear',
+                            x: 0, y: 0, x2: 0, y2: 1,
+                            colorStops: [{
+                                offset: 0,
+                                color: 'rgba(87, 181, 231, 0.2)'
+                            }, {
+                                offset: 1,
+                                color: 'rgba(87, 181, 231, 0)'
+                            }]
+                        }
+                    }
+                }],
+                tooltip: {
+                    trigger: 'axis',
+                    backgroundColor: 'rgba(255, 255, 255, 0.9)',
+                    borderColor: '#e5e7eb',
+                    textStyle: { color: '#1f2937' }
+                }
+            };
+            marketChart.setOption(marketOption);
+
+            const sentimentChart = echarts.init(document.getElementById('sentimentChart'));
+            const sentimentOption = {
+                animation: false,
+                series: [{
+                    type: 'pie',
+                    radius: ['60%', '80%'],
+                    data: [
+                        { value: 60, name: 'Bullish', itemStyle: { color: 'rgba(87, 181, 231, 1)' } },
+                        { value: 25, name: 'Neutral', itemStyle: { color: 'rgba(141, 211, 199, 1)' } },
+                        { value: 15, name: 'Bearish', itemStyle: { color: 'rgba(251, 191, 114, 1)' } }
+                    ],
+                    label: { show: false },
+                    emphasis: {
+                        itemStyle: {
+                            shadowBlur: 10,
+                            shadowOffsetX: 0,
+                            shadowColor: 'rgba(0, 0, 0, 0.5)'
+                        }
+                    }
+                }],
+                tooltip: {
+                    trigger: 'item',
+                    formatter: '{b}: {c}%',
+                    backgroundColor: 'rgba(255, 255, 255, 0.9)',
+                    borderColor: '#e5e7eb',
+                    textStyle: { color: '#1f2937' }
+                }
+            };
+            sentimentChart.setOption(sentimentOption);
+
+            window.addEventListener('resize', function() {
+                marketChart.resize();
+                sentimentChart.resize();
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = '3gFBTamdQ1P9DabRItOmew';
+    window.host = 'readdy.ai';
+</script>
+<script src="./trading_files/share.js.download"></script>
+<div id="watermark" class="group" style="position: fixed; bottom: 48px; right: 46px; width: 184px; height: 39px; background-color: rgb(240, 240, 240); border-style: solid; border-width: 3px; border-radius: 12px; border-image-slice: 3; border-image-width: 3px; border-image-outset: 0; border-color: rgb(229, 231, 235); display: flex; align-items: center; justify-content: center; cursor: pointer;"><div class="designed-by" style="color: rgb(93, 93, 93); font-family: &quot;Secular One&quot;; font-size: 12px; line-height: 20px; font-weight: 400; padding-left: 12px;">Designed by</div><img src="./trading_files/watermark.png" style="width: 86px; margin-left: 0px;"></div></body></html>
